@@ -1,0 +1,69 @@
+.missing-container{
+
+display:grid;
+
+grid-template-columns:1fr 1fr;
+
+gap:25px;
+
+}
+
+.matched-box,
+.missing-box{
+
+background:rgba(255,255,255,.05);
+
+border:1px solid rgba(255,255,255,.08);
+
+border-radius:20px;
+
+padding:25px;
+
+}
+
+.matched-box h2,
+.missing-box h2{
+
+color:white;
+
+margin-bottom:20px;
+
+}
+
+.skill-item{
+
+display:flex;
+
+align-items:center;
+
+gap:12px;
+
+padding:12px 0;
+
+color:white;
+
+font-size:15px;
+
+}
+
+.matched svg{
+
+color:#22c55e;
+
+}
+
+.missing svg{
+
+color:#ef4444;
+
+}
+
+@media(max-width:768px){
+
+.missing-container{
+
+grid-template-columns:1fr;
+
+}
+
+}

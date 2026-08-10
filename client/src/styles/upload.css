@@ -1,0 +1,18 @@
+.resume-text {
+  margin-top: 30px;
+  padding: 20px;
+  background: #f8f9fa;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  text-align: left;
+}
+
+.resume-text h2 {
+  margin-bottom: 15px;
+}
+
+.resume-text pre {
+  white-space: pre-wrap;
+  line-height: 1.6;
+  font-size: 15px;
+}

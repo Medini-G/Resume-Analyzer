@@ -1,0 +1,174 @@
+/* ==========================
+   ATS Card
+========================== */
+
+.ats-card {
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+
+    text-align: center;
+
+    width: 100%;
+
+}
+
+/* ==========================
+   Title
+========================== */
+
+.ats-card h2 {
+
+    color: #ffffff;
+
+    font-size: 1.5rem;
+
+    margin-bottom: 25px;
+
+    font-weight: 700;
+
+}
+
+/* ==========================
+   Circular Progress
+========================== */
+
+.ats-progress {
+
+    width: 180px;
+
+    height: 180px;
+
+    margin-bottom: 25px;
+
+}
+
+/* ==========================
+   Progressbar Colors
+========================== */
+
+.ats-progress .CircularProgressbar-path {
+
+    stroke: #3b82f6 !important;
+
+    stroke-linecap: round;
+
+}
+
+.ats-progress .CircularProgressbar-trail {
+
+    stroke: rgba(255,255,255,.08);
+
+}
+
+.ats-progress .CircularProgressbar-text {
+
+    fill: #ffffff;
+
+    font-size: 18px;
+
+    font-weight: bold;
+
+}
+
+.ats-progress .CircularProgressbar-background {
+
+    fill: transparent;
+
+}
+
+/* ==========================
+   Grade
+========================== */
+
+.ats-card h3 {
+
+    color: #22c55e;
+
+    font-size: 1.4rem;
+
+    margin-bottom: 12px;
+
+    font-weight: 700;
+
+}
+
+/* ==========================
+   Description
+========================== */
+
+.ats-card p {
+
+    color: #cbd5e1;
+
+    font-size: .95rem;
+
+    line-height: 1.7;
+
+    max-width: 260px;
+
+}
+
+/* ==========================
+   Hover Effect
+========================== */
+
+.ats-card:hover .ats-progress {
+
+    transform: scale(1.05);
+
+    transition: .35s;
+
+}
+
+/* ==========================
+   Tablet
+========================== */
+
+@media (max-width:768px){
+
+    .ats-progress{
+
+        width:160px;
+
+        height:160px;
+
+    }
+
+}
+
+/* ==========================
+   Mobile
+========================== */
+
+@media (max-width:480px){
+
+    .ats-card h2{
+
+        font-size:1.3rem;
+
+    }
+
+    .ats-progress{
+
+        width:140px;
+
+        height:140px;
+
+    }
+
+    .ats-card h3{
+
+        font-size:1.2rem;
+
+    }
+
+    .ats-card p{
+
+        font-size:.9rem;
+
+    }
+
+}

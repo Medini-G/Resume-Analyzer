@@ -1,0 +1,149 @@
+/* ==========================
+AI Suggestions
+========================== */
+
+.suggestions-container{
+
+    width:100%;
+
+}
+
+.suggestions-container h2{
+
+    color:white;
+
+    margin-bottom:25px;
+
+}
+
+/* Empty */
+
+.empty-suggestion{
+
+    text-align:center;
+
+    padding:40px;
+
+}
+
+.empty-suggestion svg{
+
+    color:#22c55e;
+
+    font-size:50px;
+
+}
+
+.empty-suggestion p{
+
+    color:#cbd5e1;
+
+    margin-top:15px;
+
+}
+
+/* Card */
+
+.suggestion-card{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:20px;
+
+    padding:22px;
+
+    margin-bottom:18px;
+
+    border-radius:18px;
+
+    background:rgba(255,255,255,.05);
+
+    border:1px solid rgba(255,255,255,.08);
+
+    transition:.35s;
+
+}
+
+.suggestion-card:hover{
+
+    transform:translateY(-5px);
+
+    background:rgba(255,255,255,.09);
+
+}
+
+/* Icon */
+
+.suggestion-icon{
+
+    width:60px;
+
+    height:60px;
+
+    border-radius:50%;
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    background:#facc15;
+
+    color:#111827;
+
+    font-size:24px;
+
+    flex-shrink:0;
+
+}
+
+/* Content */
+
+.suggestion-content{
+
+    flex:1;
+
+}
+
+.suggestion-content h3{
+
+    color:white;
+
+    margin-bottom:8px;
+
+}
+
+.suggestion-content p{
+
+    color:#cbd5e1;
+
+    line-height:1.7;
+
+}
+
+/* Arrow */
+
+.suggestion-arrow{
+
+    color:#22c55e;
+
+    font-size:30px;
+
+}
+
+/* Mobile */
+
+@media(max-width:768px){
+
+.suggestion-card{
+
+flex-direction:column;
+
+text-align:center;
+
+}
+
+}

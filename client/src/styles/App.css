@@ -1,0 +1,60 @@
+.app{
+
+
+    min-height:100vh;
+
+
+    transition:.4s;
+
+
+}
+
+
+
+
+.app.dark{
+
+
+    background:
+
+    radial-gradient(
+
+        circle at top,
+
+        #1e293b,
+
+        #020617
+
+    );
+
+
+
+    color:white;
+
+
+}
+
+
+
+
+
+.app.light{
+
+
+    background:
+
+    linear-gradient(
+
+        135deg,
+
+        #f8fafc,
+
+        #e2e8f0
+
+    );
+
+
+    color:#0f172a;
+
+
+}

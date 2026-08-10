@@ -1,0 +1,608 @@
+/* =====================================
+   MAIN CONTAINER
+===================================== */
+
+.upload-container {
+
+    width:90%;
+
+    max-width:900px;
+
+    margin:60px auto;
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:30px;
+
+}
+
+
+
+
+
+/* =====================================
+   UPLOAD BOX
+===================================== */
+
+
+.drop-zone {
+
+
+    padding:60px 30px;
+
+
+    text-align:center;
+
+
+    border-radius:25px;
+
+
+
+    background:
+
+    linear-gradient(
+
+        145deg,
+
+        rgba(30,41,59,0.9),
+
+        rgba(15,23,42,0.8)
+
+    );
+
+
+
+    border:
+
+    2px dashed #6366f1;
+
+
+
+    color:white;
+
+
+
+    transition:.3s;
+
+
+
+    cursor:pointer;
+
+
+}
+
+
+
+
+.drop-zone:hover {
+
+
+    transform:
+
+    translateY(-8px);
+
+
+
+    border-color:#60a5fa;
+
+
+
+    box-shadow:
+
+    0 20px 40px rgba(99,102,241,.3);
+
+
+}
+
+
+
+
+
+.drop-zone.active {
+
+
+    background:
+
+    rgba(99,102,241,.2);
+
+
+}
+
+
+
+
+
+
+.upload-icon {
+
+
+    font-size:75px;
+
+
+    color:#6366f1;
+
+
+    margin-bottom:20px;
+
+
+}
+
+
+
+
+.drop-zone h2 {
+
+
+    font-size:28px;
+
+
+}
+
+
+
+
+.drop-zone p {
+
+
+    color:#cbd5e1;
+
+
+    margin:15px;
+
+
+}
+
+
+
+
+
+.drop-zone span {
+
+
+    display:block;
+
+
+    color:#94a3b8;
+
+
+    margin:10px;
+
+
+}
+
+
+
+
+
+
+
+/* =====================================
+   BUTTON
+===================================== */
+
+
+.browse-btn {
+
+
+    display:inline-block;
+
+
+    padding:14px 35px;
+
+
+
+    border-radius:15px;
+
+
+
+    background:
+
+    linear-gradient(
+
+        135deg,
+
+        #6366f1,
+
+        #3b82f6
+
+    );
+
+
+
+    color:white;
+
+
+
+    font-weight:600;
+
+
+
+    cursor:pointer;
+
+
+}
+
+
+
+
+
+
+
+/* =====================================
+   FILE CARD
+===================================== */
+
+
+.file-card {
+
+
+    display:flex;
+
+
+    align-items:center;
+
+
+    gap:20px;
+
+
+
+    padding:20px;
+
+
+
+    border-radius:18px;
+
+
+
+    background:
+
+    rgba(255,255,255,.08);
+
+
+
+    color:white;
+
+
+
+    border:
+
+    1px solid rgba(255,255,255,.15);
+
+
+}
+
+
+
+
+.pdf-icon {
+
+
+    font-size:45px;
+
+
+    color:#ef4444;
+
+
+}
+
+
+
+
+
+.file-card h3 {
+
+
+    margin:0;
+
+
+}
+
+
+
+
+
+.file-card p {
+
+
+    color:#94a3b8;
+
+
+}
+
+
+
+
+
+
+
+/* =====================================
+   JOB DESCRIPTION
+===================================== */
+
+
+.job-description {
+
+
+    padding:25px;
+
+
+
+    border-radius:20px;
+
+
+
+    background:
+
+    rgba(255,255,255,.07);
+
+
+
+}
+
+
+
+
+
+.job-description h2 {
+
+
+    color:white;
+
+
+    margin-bottom:15px;
+
+
+}
+
+
+
+
+
+
+.job-description textarea {
+
+
+    width:100%;
+
+
+    min-height:180px;
+
+
+
+    padding:20px;
+
+
+
+    resize:none;
+
+
+
+    border:none;
+
+
+
+    outline:none;
+
+
+
+    border-radius:15px;
+
+
+
+    background:
+
+    rgba(15,23,42,.8);
+
+
+
+    color:white;
+
+
+
+    font-size:16px;
+
+
+}
+
+
+
+
+.job-description textarea::placeholder {
+
+
+    color:#94a3b8;
+
+
+}
+
+
+
+
+
+
+
+/* =====================================
+   ANALYZE BUTTON
+===================================== */
+
+
+.analyze-btn {
+
+
+    padding:18px;
+
+
+
+    border:none;
+
+
+
+    border-radius:15px;
+
+
+
+    background:
+
+    linear-gradient(
+
+        135deg,
+
+        #22c55e,
+
+        #16a34a
+
+    );
+
+
+
+    color:white;
+
+
+
+    font-size:18px;
+
+
+
+    font-weight:bold;
+
+
+
+    cursor:pointer;
+
+
+
+    transition:.3s;
+
+
+}
+
+
+
+
+.analyze-btn:hover {
+
+
+    transform:
+
+    translateY(-5px);
+
+
+
+    box-shadow:
+
+    0 15px 30px rgba(34,197,94,.35);
+
+
+}
+
+
+
+
+.analyze-btn:disabled {
+
+
+    opacity:.5;
+
+
+}
+
+
+
+
+
+
+
+/* =====================================
+   LOADING
+===================================== */
+
+
+.loading {
+
+
+    text-align:center;
+
+
+    color:#60a5fa;
+
+
+    animation:pulse 1.5s infinite;
+
+
+}
+
+
+
+
+@keyframes pulse {
+
+
+    0%{
+
+        opacity:.4;
+
+    }
+
+
+    50%{
+
+        opacity:1;
+
+    }
+
+
+    100%{
+
+        opacity:.4;
+
+    }
+
+
+}
+
+
+
+
+
+
+
+/* =====================================
+   MOBILE
+===================================== */
+
+
+@media(max-width:768px){
+
+
+.upload-container{
+
+
+    width:95%;
+
+
+}
+
+
+
+.drop-zone{
+
+
+    padding:40px 20px;
+
+
+}
+
+
+
+.upload-icon{
+
+
+    font-size:55px;
+
+
+}
+
+
+}
